@@ -1,0 +1,13 @@
+sky:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    host: localhost
+    port: 3306
+    username: root
+    password: wxy20040726
+    database: pac
+  wechat:
+    appid: wx5c2d1ccd7a2e6c83
+    secret: 53d547705edee7f53ca429c4160aff9d
+
+
